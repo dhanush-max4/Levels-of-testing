@@ -1,0 +1,40 @@
+1.Explain about Different Levels of Testing
+
+
+Levels of Testing are the different stages of software testing performed to ensure that the application works correctly. Each level focuses on testing a specific part of the software before moving to the next stage.
+
+There are four main levels of testing:
+
+1.Unit Testing
+2.Integration Testing
+3.System Testing
+4.User Acceptance Testing (UAT)
+
+1. Unit Testing
+
+             Unit Testing is the process of testing individual components or modules of an application to ensure they work correctly,It is performed by developer. 
+
+Example:
+Testing a login method to check whether it accepts valid username and password.
+
+2. Integration Testing
+
+                    Integration Testing checks whether different modules work together correctly after they are combined.It can be Performed by Developers or Testers.
+
+Example:
+Checking whether the login module correctly connects with the dashboard module.
+
+3. System Testing
+
+          System Testing is performed on the complete application to verify that it meets all the specified requirements.It is Performed by Testers.
+
+Example:
+Testing the complete hospital appointment system, including login, booking appointments, viewing history, and logout.
+
+4. User Acceptance Testing (UAT)
+
+                    User Acceptance Testing is the final level of testing where the customer or end user verifies that the software meets their business requirements,It is Performed by Customer or End User.
+
+Example:
+A hospital staff member tests the appointment system before it is released for actual use.
+
